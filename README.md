@@ -9,9 +9,9 @@ Sockets Links.
  server .
 4. Send and receive the message using the send function in socket.
 ## PROGRAM
-developed by:Shanmuga priya K
+developed by:Syed Najmuddin M R
 
-Register no: 212225040401
+Register no: 212225040456
 # server.py
 ```
 import socket 
